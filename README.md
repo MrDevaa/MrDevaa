@@ -1,69 +1,34 @@
-<!-- Profile README for MrDevaa -->
+# Deva (MrDevaa)
 
-<h1 align="center">
-  Welcome to My Space 🚀
-  <br>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=00FFD0&random=false&center=true&vCenter=true&width=435&lines=Let's+code+together!" alt="Typing SVG" />
-</h1>
+Software engineering student. I mostly work on backend, cloud deployment
+(Docker, Kubernetes) and applied AI, with some embedded work on ESP32.
 
+## Projects
 
----
+**[PicToPlate](https://github.com/MrDevaa/CloudVision_v2)**: upload a photo of
+ingredients, get recipes. YOLO v11 detects the food (Python/Flask + OpenCV),
+the Spoonacular API returns matching recipes, the front end is Next.js.
+Containerised with Docker and deployed on Kubernetes.
 
-## 🧑‍💻 About Me
+**[Semantic book recommender](https://github.com/MrDevaa/book-recommender)**:
+my run through the freeCodeCamp course. Book descriptions are turned into
+OpenAI embeddings and stored in Chroma (LangChain); search by free text,
+zero-shot fiction / non-fiction labels, filter by emotional tone, Gradio UI.
 
-Hi, I’m MrDevaa, a passionate Software Engineer who loves building robust cloud-native apps and exploring the depths of code.  
-**Let’s code together!**
+**[Books REST API in .NET 9](https://github.com/MrDevaa/REST-_APIs_in.NET-9)**:
+CRUD API for books in C#: controller, request/response contracts kept apart
+from the model, service behind an interface (in-memory for now), build checked
+by GitHub Actions.
 
----
+Also on this account: a Hardhat smart-contract exercise, a React dashboard,
+a Vue app, a DevOps lab, and practice repos in C, C++, Rust, Java and Node.js.
 
-## 🌟 Featured Projects
+## Stack
 
-### [Book_recommender](https://github.com/MrDevaa/book-recommender)
-> My flagship project focused on cloud solutions and next-gen infrastructure.  
-> (Demo and details coming soon!)
+C# / .NET · Python · TypeScript (Next.js, React, Vue) · C / C++ ·
+Docker · Kubernetes · GitHub Actions · Linux
 
-### [CloudVision_v2](https://github.com/MrDevaa/CloudVision_v2)
-> A project showcasing advanced cloud-based vision processing and AI integration.  
-> (Check it out for innovative cloud vision applications!)
+## Stats
 
-### [REST-_APIs_in.NET-9](https://github.com/MrDevaa/REST-_APIs_in.NET-9)
-> A modern REST API implementation using .NET 9. 
-> Clean architecture, C# best practices, and full-featured backend development.
----
-
-## 🕵️‍♂️ Interests
-
-<div align="left">
-  <img src="https://img.shields.io/badge/Cybersecurity-23272F?style=for-the-badge&logo=hackthebox&logoColor=00ff00" alt="Cybersecurity"/>
-  <img src="https://img.shields.io/badge/Cloud%20Computing-23272F?style=for-the-badge&logo=cloudflare&logoColor=00C6FF" alt="Cloud"/>
-</div>
-
----
-
-## 📈 GitHub Stats
-
-<div align="center" style="background:#18181B; border-radius:12px; padding:8px">
-  <img src="https://github-readme-stats.vercel.app/api?username=MrDevaa&show_icons=true&theme=dark&hide_border=true&icon_color=00FFD0&title_color=00FFD0" height="135" alt="MrDevaa's GitHub stats">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=MrDevaa&theme=dark&hide_border=true&date_format=M%20j%5B%2C%20Y%5D&ring=00FFD0&fire=00FFD0" height="135" alt="GitHub streak">
-</div>
-
----
-
-## 🌌 Fun Fact
-
-> “Code is poetry in motion. Let’s build something legendary.”
-
----
-
-
-
-###
-
-<img src="https://raw.githubusercontent.com/ArthurJenck/ArthurJenck/output/snake.svg" alt="Snake animation" />
-
-###
-
-
-<!--
-Profile crafted with ❤️ by MrDevaa & GitHub Copilot
--->
+<img src="https://github-readme-stats.vercel.app/api?username=MrDevaa&show_icons=true&theme=dark&hide_border=true" height="140" alt="GitHub stats for MrDevaa">
+<img src="https://streak-stats.demolab.com?user=MrDevaa&theme=dark&hide_border=true" height="140" alt="GitHub streak for MrDevaa">
