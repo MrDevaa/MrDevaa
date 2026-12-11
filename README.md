@@ -6,9 +6,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=00FFD0&random=false&center=true&vCenter=true&width=435&lines=Let's+code+together!" alt="Typing SVG" />
 </h1>
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,nextjs,python,flask,fastapi,php,mysql,docker,kubernetes,grafana,prometheus,c,dotnet,cs,visualstudio" alt="Skill icons" style="margin-bottom: 10px;" />
-</div>
 
 ---
 
@@ -16,17 +13,6 @@
 
 Hi, I’m MrDevaa, a passionate Software Engineer who loves building robust cloud-native apps and exploring the depths of code.  
 **Let’s code together!**
-
----
-
-## 🛠️ Tech Stack
-
-```text
-Languages:    JavaScript · TypeScript · Python · PHP · C
-Frameworks:   Next.js · Flask · FastAPI
-DevOps:       Docker · Kubernetes · Grafana · Prometheus · CI/CD pipelines
-Databases:    MySQL
-```
 
 ---
 
